@@ -1,0 +1,40 @@
+{
+  "seller": [
+    {
+      "id": "0219",
+      "name": "gajendra sharma",
+      "email": "gajendra@123gmail.com",
+      "pasword": "1ewe234"
+    },
+    {
+      "id": "5cd4",
+      "name": "vijay  sharma",
+      "email": "vijay@123gmail.com",
+      "pasword": "1234"
+    },
+    {
+      "id": "3b7f",
+      "name": "sds sharma",
+      "email": "vijay@123gmail.com",
+      "pasword": "1234"
+    },
+    {
+      "id": "fad6",
+      "name": "hiuhh",
+      "password": "iuiuhio",
+      "Email": "iioik"
+    },
+    {
+      "id": "bd49",
+      "name": "sadsa",
+      "password": "sadas",
+      "Email": "sadasd"
+    },
+    {
+      "id": "46a8",
+      "name": "sadsa",
+      "password": "sadas",
+      "Email": "sadasd"
+    }
+  ]
+}
